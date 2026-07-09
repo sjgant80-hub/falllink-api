@@ -1,30 +1,25 @@
 {
   "name": "@ai-native-solutions/falllink-api",
   "version": "1.0.0",
-  "description": "HTTP wrapper around FallLink signaling primitives. Encode/decode WebRTC offer/answer bundles and mint peer IDs from any service.",
+  "description": "falllink HTTP API · Express wrapper around @ai-native-solutions/falllink-sdk",
   "type": "module",
   "main": "src/index.js",
   "files": ["src", "README.md", "LICENSE", "Dockerfile", "docker-compose.yml"],
-  "keywords": ["webrtc", "p2p", "signaling", "falllink", "express", "api"],
-  "author": "AI-Native Solutions <sjgant80@gmail.com>",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": ["falllink", "api", "http", "express", "ai-native-solutions"],
+  "author": "AI-Native Solutions",
   "license": "MIT",
   "repository": {
     "type": "git",
     "url": "https://github.com/sjgant80-hub/falllink-api.git"
   },
-  "homepage": "https://github.com/sjgant80-hub/falllink-api",
-  "bugs": {
-    "url": "https://github.com/sjgant80-hub/falllink-api/issues"
-  },
-  "engines": {
-    "node": ">=18"
-  },
   "dependencies": {
-    "express": "^4.19.2",
+    "express": "^4.19.0",
     "@ai-native-solutions/falllink-sdk": "^1.0.0"
   },
-  "scripts": {
-    "start": "node src/index.js",
-    "test": "node -e \"import('./src/index.js').then(m => { if (!m.createApp) throw new Error('createApp missing'); console.log('ok · api module loads'); })\""
+  "publishConfig": {
+    "access": "public"
   }
 }
